@@ -1,0 +1,6 @@
+{
+  "name": "زَربام — پلتفرم جامع زیبایی و آرایشگاه",
+  "description": "پلتفرم جامع رزرو آنلاین آرایشگاه‌های زنانه و مردانه، مشاهده نمونه‌کارهای متخصصان و فروشگاه محصولات زیبایی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
